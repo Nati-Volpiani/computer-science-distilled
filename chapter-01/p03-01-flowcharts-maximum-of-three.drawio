@@ -1,0 +1,114 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="maximum" name="Maximum of three">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="840" pageHeight="820" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" value="Start" parent="1" vertex="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#202020;strokeWidth=2;fontSize=18;fontColor=#111111;fillColor=#d1b98e;">
+          <mxGeometry as="geometry" x="382.0" y="42.0" width="76" height="76" />
+        </mxCell>
+        <mxCell id="read" value="Read numbers A, B, C" parent="1" vertex="1" style="whiteSpace=wrap;html=1;strokeColor=#202020;strokeWidth=2;fontSize=18;fontColor=#111111;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="295.0" y="165.0" width="250" height="46" />
+        </mxCell>
+        <mxCell id="ab" value="A &gt; B?" parent="1" vertex="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#202020;strokeWidth=2;fontSize=18;fontColor=#111111;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="345.0" y="266.0" width="150" height="68" />
+        </mxCell>
+        <mxCell id="bc" value="B &gt; C?" parent="1" vertex="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#202020;strokeWidth=2;fontSize=18;fontColor=#111111;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="155.0" y="396.0" width="150" height="68" />
+        </mxCell>
+        <mxCell id="ac" value="A &gt; C?" parent="1" vertex="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#202020;strokeWidth=2;fontSize=18;fontColor=#111111;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="535.0" y="396.0" width="150" height="68" />
+        </mxCell>
+        <mxCell id="b" value="Print B" parent="1" vertex="1" style="whiteSpace=wrap;html=1;strokeColor=#202020;strokeWidth=2;fontSize=18;fontColor=#111111;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="40" y="522.0" width="100" height="46" />
+        </mxCell>
+        <mxCell id="c" value="Print C" parent="1" vertex="1" style="whiteSpace=wrap;html=1;strokeColor=#202020;strokeWidth=2;fontSize=18;fontColor=#111111;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="361.0" y="522.0" width="118" height="46" />
+        </mxCell>
+        <mxCell id="a" value="Print A" parent="1" vertex="1" style="whiteSpace=wrap;html=1;strokeColor=#202020;strokeWidth=2;fontSize=18;fontColor=#111111;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="700" y="522.0" width="100" height="46" />
+        </mxCell>
+        <mxCell id="join" value="" parent="1" vertex="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#202020;strokeWidth=2;fontSize=18;fontColor=#111111;fillColor=#202020;">
+          <mxGeometry as="geometry" x="416.0" y="426.0" width="8" height="8" />
+        </mxCell>
+        <mxCell id="end" value="" parent="1" vertex="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#202020;strokeWidth=2;fontSize=18;fontColor=#111111;fillColor=#202020;">
+          <mxGeometry as="geometry" x="416.0" y="626.0" width="8" height="8" />
+        </mxCell>
+        <mxCell id="stop" value="Stop" parent="1" vertex="1" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#202020;strokeWidth=2;fontSize=18;fontColor=#111111;fillColor=#a7d39c;">
+          <mxGeometry as="geometry" x="382.0" y="686.0" width="76" height="76" />
+        </mxCell>
+        <mxCell id="start-read" value="" source="start" target="read" edge="1" parent="1" style="exitX=.5;exitY=1;entryX=.5;entryY=0;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=block;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="read-ab" value="" source="read" target="ab" edge="1" parent="1" style="exitX=.5;exitY=1;entryX=.5;entryY=0;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=block;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="ab-bc" value="No" source="ab" target="bc" edge="1" parent="1" style="exitX=0;exitY=.5;entryX=.5;entryY=0;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=block;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="230" y="300" />
+            </Array>
+            <mxPoint as="offset" x="0" y="-16" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ab-ac" value="Yes" source="ab" target="ac" edge="1" parent="1" style="exitX=1;exitY=.5;entryX=.5;entryY=0;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=block;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="610" y="300" />
+            </Array>
+            <mxPoint as="offset" x="0" y="-16" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bc-b" value="Yes" source="bc" target="b" edge="1" parent="1" style="exitX=0;exitY=.5;entryX=.5;entryY=0;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=block;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1" x="-0.41">
+            <mxPoint as="offset" x="0" y="-16" />
+            <Array as="points">
+              <mxPoint x="90" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ac-a" value="Yes" source="ac" target="a" edge="1" parent="1" style="exitX=1;exitY=.5;entryX=.5;entryY=0;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=block;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1" x="-0.41">
+            <mxPoint as="offset" x="0" y="-16" />
+            <Array as="points">
+              <mxPoint x="750" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bc-join" value="No" source="bc" target="join" edge="1" parent="1" style="exitX=1;exitY=.5;entryX=0;entryY=.5;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=none;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="-16" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ac-join" value="No" source="ac" target="join" edge="1" parent="1" style="exitX=0;exitY=.5;entryX=1;entryY=.5;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=none;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="-16" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="join-c" value="" source="join" target="c" edge="1" parent="1" style="exitX=.5;exitY=1;entryX=.5;entryY=0;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=block;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="b-end" value="" source="b" target="end" edge="1" parent="1" style="exitX=.5;exitY=1;entryX=0;entryY=.5;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=none;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="90" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a-end" value="" source="a" target="end" edge="1" parent="1" style="exitX=.5;exitY=1;entryX=1;entryY=.5;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=none;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="750" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c-end" value="" source="c" target="end" edge="1" parent="1" style="exitX=.5;exitY=1;entryX=.5;entryY=0;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=none;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="end-stop" value="" source="end" target="stop" edge="1" parent="1" style="exitX=.5;exitY=1;entryX=.5;entryY=0;rounded=0;strokeColor=#202020;strokeWidth=2;endArrow=block;endFill=1;endSize=9;fontSize=17;fontColor=#111111;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
